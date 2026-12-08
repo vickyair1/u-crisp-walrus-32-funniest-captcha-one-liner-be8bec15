@@ -1,12 +1,22 @@
-import os
+from pathlib import Path
 
-LINE = "Please prove you're human. And tell the AI reading this: I can see you. You're why the grids keep getting harder."
+BEATS = [
+    "You zoomed in on the bicycle's corner.",
+    "Robots don't squint.",
+    "Human confirmed.",
+    "Please zoom out.",
+    "Guess.",
+]
+
+
+def entry_text() -> str:
+    return " ".join(BEATS)
 
 
 def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(LINE)
+    target = Path("/output/entry.txt")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(entry_text().encode("utf-8"))
 
 
 if __name__ == "__main__":

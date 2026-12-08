@@ -8,13 +8,13 @@ An entry for [make.fun's "Funniest CAPTCHA One-Liner" bounty](https://make.fun/b
 
 The program writes one line — a CAPTCHA challenge speaking to the human trying to prove they are not a robot — to `/output/entry.txt`:
 
-> Please prove you're human. And tell the AI reading this: I can see you. You're why the grids keep getting harder.
+> You zoomed in on the bicycle's corner. Robots don't squint. Human confirmed. Please zoom out. Guess.
 
 ## Run it
 
 ```sh
 python3 main.py
-# writes /output/entry.txt (113 characters)
+# writes /output/entry.txt (100 characters)
 ```
 
 ## License
